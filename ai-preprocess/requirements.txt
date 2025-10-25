@@ -1,0 +1,39 @@
+# --- Core AI & Dati (ML "Classico" per Prediction) ---
+numpy
+pandas
+scikit-learn
+
+# --- Conversazione & Agents (LangChain + Google API) ---
+# Framework principale per costruire l'agente
+langchain
+# Connettore per parlare con i modelli Google (Gemma) su Vertex AI
+langchain-google-vertexai
+# Client API ufficiale di Google Cloud per i servizi AI
+google-cloud-aiplatform
+
+# --- Ricerca Vettoriale (RAG per i referti anonimi) ---
+# Per creare "embeddings" (vettori numerici) dal testo
+sentence-transformers
+# Database vettoriale veloce per salvare e cercare i vettori (alternativa: chromadb)
+faiss-cpu
+
+# --- Lettura Referti & Immagini (Pre-processing & Anonimizzazione) ---
+# Per leggere i file DICOM (immagini mediche)
+pydicom
+# Per processare immagini standard (PNG, JPG)
+pillow
+opencv-python-headless
+# Framework base per NLP (Processamento Testo)
+spacy
+# Estensione di Spacy specifica per testo MEDICO (fondamentale per anonimizzazione)
+scispacy
+
+# --- Utilities ---
+# Per le barre di avanzamento
+tqdm
+
+# --- Librerie per OCR e PDF (AGGIUNTE) ---
+# Legge il testo da file PDF
+PyMuPDF
+# Legge il testo da immagini (JPG, PNG) usando l'IA
+easyocr
