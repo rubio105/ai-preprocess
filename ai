@@ -1,6 +1,0 @@
-preprocess/
-  ├── requirements.txt
-  ├── run_deid.py
-  ├── deid_text.py
-  ├── deid_dicom.py
-  └── validate_and_pack.py
